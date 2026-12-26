@@ -1,0 +1,5 @@
+site_name: دليل تشطيب الشقق في الإمارات
+site_description: دليل عملي لاختيار خامات تشطيب الشقق في الإمارات وترتيب البنود داخل الميزانية.
+docs_dir: docs
+theme:
+  name: readthedocs
